@@ -15,3 +15,4 @@ if __name__ == "__main__":
     print("Division:",divide_nums(10, 2))
     print("Power:",power(2, 4))
     print("Multiplication:",multiply_nums(3, 4))
+    print("Stash me")
